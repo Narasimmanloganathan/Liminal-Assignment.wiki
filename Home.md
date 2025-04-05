@@ -87,7 +87,7 @@ for example:
 * Include keyboard shortcuts for power users.
 * Add links to relevant API documentation for automated staking.
 * Include Document steps for mobile vs desktop differences.
-==================================================================
+=================================================================================
 3.# API Redesign for REST standards:
 
 1. Get Transfers API
