@@ -57,4 +57,92 @@ When screeningFlag is set to true:
 ==================================================
 2.
 
+Please follow the instructions below to enhance the Solana Staking Guide:
+
+1. Add clear prerequisites section (what users need before starting)
+
+for example: 
+* Staking enabled for your organization (contact: sales@lmnl.app)
+* Two-factor authentication (2FA) configured
+* Make sure that the Liminal Vaults mobile app installed and accessible for signing
+* A funded Solana (SOL) wallet in Liminal Vaults.
+
+1. Illustration Enhancements:
+
+* Add annotated screenshots of the Liminal dashboard at each key step.
+* Include diagrams of the staking flow.
+* Use callout boxes for warnings and important notes.
+
+1. Procedure Improvements:
+
+* improve the procedure little more clear. 
+* You can use Simplified Technical English (STE) to understand it better, there are writing rules for it.
+
+
+for example: 
+* Log into the Liminal Vaults web dashboard.
+* Go to the Staking section from the left menu.
+* Locate SOL in the asset list and click Start Staking.
+
+# User Experience Improvements:
+
+* Include keyboard shortcuts for power users.
+* Add links to relevant API documentation for automated staking.
+* Include Document steps for mobile vs desktop differences.
+=====================================================================================
+3.
+
+# API Redesign for REST standards:
+
+1. Get Transfers API
+
+Current: GET /gettransfers
+
+RESTful: GET /v1/transfers
+# Improvements:
+
+* Use plural nouns for collections.
+
+* Support filtering via query parameters: GET /transfers?walletId=123&status=completed.
+
+* Add pagination: GET /v1/transfers?limit=50&offset=100
+
+* Consistent response structure with HATEOAS links.
+
+# Response body example:
+`{
+  "data": [
+    {
+      "id": "trf_001",
+      "wallet_id": "abc123",
+      "direction": "outbound",
+      "asset": "SOL",
+      "amount": "50",
+      "status": "completed",
+      "created_at": "2025-03-21T10:15:30Z"
+    },
+    ...
+  ],
+  "pagination": {
+    "total": 120,
+    "page": 2,
+    "limit": 25
+  }
+}
+`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
