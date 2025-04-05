@@ -90,7 +90,7 @@ for example:
 ==============================================================================
 3. API Redesign for REST standards:
 
-1. Get Transfers API
+# Get Transfers API
 
 Current: GET /gettransfers
 
@@ -126,8 +126,7 @@ RESTful: GET /v1/transfers
   }
 }
 `
-
-2. Send Many Transaction API
+# Send Many Transaction API
 
 Current: POST /sendmanytransaction
 RESTful: POST /v1/wallets/{wallet_id}/transactions​
@@ -188,7 +187,7 @@ Implement comprehensive error responses to handle various failure scenarios.
   }
 }
 `
-3. Get Wallet Balance API
+# Get Wallet Balance API
 
 Current: GET /getwalletbalance
 RESTful: GET /v1/wallets/{walletId}/balance
