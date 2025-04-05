@@ -131,6 +131,73 @@ RESTful: GET /v1/transfers
 }
 `
 
+2. Send Many Transaction API
+
+Current: POST /sendmanytransaction
+RESTful: POST /v1/wallets/{wallet_id}/transactions​
+
+# Request Body Parameters
+
+Structure the request body to accommodate both single and multiple transactions, ensuring clarity and flexibility.
+
+* Example:
+`{
+  "transactions": [
+    {
+      "destination_address": "string",
+      "amount": "string",
+      "asset": "string",
+      "memo": "string" // Optional, applicable for certain chains
+    }
+    // Additional transactions can be added here
+  ]
+}
+`
+# Response :
+
+* Provide a structured response that includes the status and details of each transaction.
+* Including transaction_id and status for each transaction aids in tracking and managing transactions post-submission.
+
+* Example:
+`{
+  "wallet_id": "string",
+  "transactions": [
+    {
+      "transaction_id": "string",
+      "status": "string",
+      "destination_address": "string",
+      "amount": "string",
+      "asset": "string",
+      "created_at": "string"
+    }
+    // Additional transaction responses
+  ]
+}
+`
+# Error Handling
+Implement comprehensive error responses to handle various failure scenarios.
+
+* Example:
+`{
+  "error": {
+    "code": "string",
+    "message": "string",
+    "details": [
+      {
+        "field": "string",
+        "issue": "string"
+      }
+      // Additional error details
+    ]
+  }
+}
+`
+
+
+
+
+
+
 
 
 
