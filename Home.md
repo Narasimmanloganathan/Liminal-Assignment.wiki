@@ -192,6 +192,45 @@ Implement comprehensive error responses to handle various failure scenarios.
   }
 }
 `
+3. Get Wallet Balance API
+
+Current: GET /getwalletbalance
+RESTful: GET /v1/wallets/{walletId}/balance
+
+# Response example:
+
+`{
+  "wallet_id": "wlt_abc123",
+  "balances": [
+    {
+      "asset": "SOL",
+      "available": "120.5",
+      "locked": "30.0",
+      "total": "150.5"
+    },
+    {
+      "asset": "USDC",
+      "available": "950.00",
+      "locked": "0",
+      "total": "950.00"
+    }
+  ]
+}
+`
+# Error Example
+* 404 : Not found 
+
+Body:
+
+`{
+  "error": {
+    "code": "WALLET_NOT_FOUND",
+    "message": "The requested wallet does not exist."
+  }
+}
+`
+
+
 
 
 
