@@ -54,7 +54,7 @@ When screeningFlag is set to true:
   "screeningFlag": true
 }`
 
-================================================================================================================
+===========================================================================
 2.Please follow the instructions below to enhance the Solana Staking Guide:
 
 1. Add clear prerequisites section (what users need before starting)
@@ -87,7 +87,7 @@ for example:
 * Include keyboard shortcuts for power users.
 * Add links to relevant API documentation for automated staking.
 * Include Document steps for mobile vs desktop differences.
-=====================================================================================
+==================================================================
 3.# API Redesign for REST standards:
 
 1. Get Transfers API
