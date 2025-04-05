@@ -16,7 +16,7 @@ screeningFlag: boolean (optional, default: false)
 ## Response body
 
 data:
-  > screeningResult: string ("passed" when all addresses pass screening)
+  > screeningResult: string ("passed" when all addresses pass screening),
  >  screeningID: integer (unique identifier for the screening event)
 
 * 400 : Bad Request
@@ -36,4 +36,22 @@ data:
     }]
   }
 }`
+
+# Address Screening Behavior:
+
+When screeningFlag is set to true:
+1. All destination addresses are screened through Cube3's Inspector API
+1. If any address has a combined Risk Score > 80:
+* The entire transaction is blocked
+* Returns 400 error with details of the first blocked address
+1. If all addresses have Risk Score ≤ 80:
+* Transaction proceeds normally.
+* screeningResult and screeningID are included in the response".
+
+# Example request with screeningFlag:
+`{
+  "recipients": [...],
+  "screeningFlag": true
+}`
+
 
