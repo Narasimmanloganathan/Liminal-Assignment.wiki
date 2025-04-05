@@ -55,9 +55,7 @@ When screeningFlag is set to true:
 }`
 
 ==================================================
-2.
-
-Please follow the instructions below to enhance the Solana Staking Guide:
+2.Please follow the instructions below to enhance the Solana Staking Guide:
 
 1. Add clear prerequisites section (what users need before starting)
 
@@ -90,9 +88,7 @@ for example:
 * Add links to relevant API documentation for automated staking.
 * Include Document steps for mobile vs desktop differences.
 =====================================================================================
-3.
-
-# API Redesign for REST standards:
+3.# API Redesign for REST standards:
 
 1. Get Transfers API
 
@@ -242,8 +238,9 @@ Due to NATO confidentiality, I can't share documentation from previous roles. Ho
 1. Query/path/body parameters
 1. Authentication requirements
 1. Define standard error responses (4xx, 5xx) with explanations.
-1. Work with tools like Swagger, Postman, Markdown, XML editor depends on project requirements
+1. Work with tools like Swagger, Postman, Markdown, XML editor depends on project requirements.
 
+Apart from that, I have also written and revised the manuals listed below:
 * User Guides:
 * Operation manual
 * Installation Manual
