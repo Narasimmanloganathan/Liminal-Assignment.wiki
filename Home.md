@@ -229,6 +229,28 @@ Body:
   }
 }
 `
+=========================================================================
+Q4: Writing Samples
+
+Due to NATO confidentiality, I can't share documentation from previous roles. However, these are the types of technical documentation I've created:
+
+* API Documentation
+1. Write clear, structured, and accurate descriptions for API endpoints, including:
+
+1. HTTP methods (GET, POST, PUT, DELETE)
+1. Request/response schemas
+1. Query/path/body parameters
+1. Authentication requirements
+1. Define standard error responses (4xx, 5xx) with explanations.
+1. Work with tools like Swagger, Postman, Markdown, XML editor depends on project requirements
+
+* User Guides:
+* Operation manual
+* Installation Manual
+
+
+
+
 
 
 
