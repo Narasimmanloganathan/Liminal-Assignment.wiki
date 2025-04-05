@@ -54,7 +54,7 @@ When screeningFlag is set to true:
   "screeningFlag": true
 }`
 
-==================================================
+================================================================================================================
 2.Please follow the instructions below to enhance the Solana Staking Guide:
 
 1. Add clear prerequisites section (what users need before starting)
